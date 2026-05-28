@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Elige tu Banda Pirata</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="OnePiece.html">INICIO</a></li>
+                <li><a href="tripulacion.html">TRIPULACIÓN</a></li>
+                <li><a href="arcos.html">ARCOS</a></li>
+                <li><a href="banda.html">ELIGE TU BANDA</a></li>
+                <li><a href="frutas.html">FRUTAS DEL DIABLO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-banda">
+        <h1 class="titulo-principal">¡Crea tu propia Banda Pirata!</h1>
+
+        <p>Rellena el formulario y conviértete en el capitán de tu tripulación.</p>
+
+        <form id="form-banda" action="#">
+            <!-- Nombre de la banda -->
+            <label for="nombre-banda">Nombre de tu banda:</label><br>
+            <input type="text" id="nombre-banda" name="nombre-banda" class="input-text" placeholder="Ej: Sombreros del Amanecer" required><br><br>
+
+            <!-- Capitán -->
+            <label for="capitan">Nombre del Capitán:</label><br>
+            <input type="text" id="capitan" name="capitan" class="input-text" placeholder="Ej: Luffy" required><br><br>
+
+            <!-- Número de miembros -->
+            <label for="miembros">Número de miembros:</label><br>
+            <input type="number" id="miembros" name="miembros" class="input-text" min="1" max="20" required><br><br>
+
+            <!-- Tipo de fruta preferida -->
+            <label for="fruta">Fruta del Diablo favorita:</label><br>
+            <select id="fruta" name="fruta" class="select-input" required>
+                <option value="">--Selecciona una--</option>
+                <option value="paramecia">Paramecia</option>
+                <option value="zoan">Zoan</option>
+                <option value="logia">Logia</option>
+            </select><br><br>
+
+            <!-- Habilidades especiales -->
+            <label>Habilidades especiales que deseas en tu tripulación:</label><br>
+            <input type="checkbox" id="fuerza" name="habilidades" value="fuerza">
+            <label for="fuerza">Fuerza</label><br>
+            <input type="checkbox" id="estrategia" name="habilidades" value="estrategia">
+            <label for="estrategia">Estrategia</label><br>
+            <input type="checkbox" id="magia" name="habilidades" value="magia">
+            <label for="magia">Magia / Fruta del Diablo</label><br><br>
+
+            <!-- Tipo de barco -->
+            <label>Tipo de barco:</label><br>
+            <input type="radio" id="velero" name="barco" value="velero" required>
+            <label for="velero">Velero</label><br>
+            <input type="radio" id="fragata" name="barco" value="fragata">
+            <label for="fragata">Fragata</label><br>
+            <input type="radio" id="acorazado" name="barco" value="acorazado">
+            <label for="acorazado">Acorazado</label><br><br>
+
+            <!-- Comentarios -->
+            <label for="comentarios">Comentarios / Mensaje a tu tripulación:</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="50" class="textarea-input" placeholder="Escribe aquí…"></textarea><br><br>
+
+            <!-- Botón enviar -->
+            <button type="submit" class="btn-enviar">Crear Banda</button>
+        </form>
+    </main>
+</body>
+</html>
